@@ -62,3 +62,27 @@ GitHub: [@BhawanthaHesh](https://github.com/BhawanthaHesh)
 <p align="center">
   Made with ❤️, curiosity and AI assistance.
 </p>
+
+## 📱 App Screenshots
+
+### Login
+![Login](screenshots/Login.jpg)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.jpg)
+
+### Signal Information
+![Signal](screenshots/Signal.jpg)
+
+### Connected Devices
+![Devices](screenshots/Devices.jpg)
+
+### Wi-Fi Management
+![Wi-Fi](screenshots/Wifi.jpg)
+
+### Data Usage
+![Usage](screenshots/Usage.jpg)
+
+### More Features
+![More](screenshots/More.jpg)
+
